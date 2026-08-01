@@ -1,0 +1,8 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Breadcrumb, PageHero } from "@/components/Editorial";
+import { siteInfo } from "@/data/site";
+import { createPageMetadata } from "@/data/seo";
+
+export const metadata: Metadata = createPageMetadata("문의하기", "이코노믹북스 출판 그룹의 도서와 출판 관련 문의 안내입니다.", "/contact");
+export default function ContactPage() { return <><div className="shell"><Breadcrumb items={[{ label: "홈", href: "/" }, { label: "문의하기" }]} /></div><PageHero eyebrow="CONTACT" title="책과 출판에 관한 이야기를 들려주세요" description="원고 투고와 출판 상담은 전용 안내 페이지에서 준비 단계에 맞게 확인할 수 있습니다." /><section className="contact-layout shell"><div className="contact-pending"><span className="eyebrow">CONTACT CHANNEL</span><h2>일반 문의 채널 안내</h2>{siteInfo.email ? <p>도서, 저작권, 강연 등 일반 문의는 <a href={`mailto:${siteInfo.email}`}>{siteInfo.email}</a>로 보내주세요.</p> : <p>일반 문의 이메일과 전화번호는 공식 정보가 확정되는 대로 안내합니다. 현재 이 페이지에서는 개인정보를 입력받거나 저장하지 않습니다.</p>}<div><Link href="/submission" className="button button-dark">원고 투고 안내</Link><Link href="/submission?type=publishing-consultation#consultation-paths" className="button button-outline">출판 상담 안내</Link></div></div><aside><span className="eyebrow">PUBLISHER</span><h2>{siteInfo.publisherName}</h2><dl><div><dt>대표</dt><dd>{siteInfo.representativeName}</dd></div>{siteInfo.phone && <div><dt>전화</dt><dd><a href={`tel:${siteInfo.phone}`}>{siteInfo.phone}</a></dd></div>}{siteInfo.email && <div><dt>이메일</dt><dd><a href={`mailto:${siteInfo.email}`}>{siteInfo.email}</a></dd></div>}{siteInfo.address && <div><dt>주소</dt><dd>{siteInfo.address}</dd></div>}</dl></aside></section></>; }
