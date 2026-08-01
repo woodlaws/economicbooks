@@ -18,11 +18,13 @@ export default async function Home() {
   const newBooks = publicBooks.filter((book) => book.newRelease).slice(0, 5);
   return <>
     <section className="home-hero">
-      <div className="hero-copy"><span className="eyebrow">SINCE 1995 · THREE IMPRINTS</span><h1>좋은 책은,<br />오래 남습니다</h1><p>1995년부터 사람과 세상을 연결하는<br className="desktop-only" /> 책을 만들어왔습니다.</p><div className="hero-buttons"><Link href="/books" className="button button-dark">신간 도서 보기</Link><Link href="/submission" className="text-link">원고 투고하기 <span>→</span></Link></div><div className="heritage"><span>⌁</span><div><small>SINCE 1995</small><strong>30+ YEARS</strong></div><span>⌁</span></div></div>
-      <div className="hero-books" aria-label="세 출판 브랜드를 상징하는 추상형 책 표지">
-        <div className="hero-book hero-book-navy"><small>생각을 움직이는 책</small><strong>전문성과<br />통찰</strong><i>ECONOMIC BOOKS</i></div>
-        <div className="hero-book hero-book-paper"><small>오늘의 삶에 가까운</small><strong>실용성과<br />활력</strong><i>AMAZON BOOKS</i></div>
-        <div className="hero-book hero-book-green"><small>마음 곁에 머무는</small><strong>문학성과<br />휴식</strong><i>JIPSAJAE</i></div>
+      <div className="home-hero-inner">
+        <div className="hero-copy"><span className="eyebrow">SINCE 1995 · THREE IMPRINTS</span><h1>좋은 책은,<br />오래 남습니다</h1><p>1995년부터 사람과 세상을 연결하는<br className="desktop-only" /> 책을 만들어왔습니다.</p><div className="hero-buttons"><Link href="/books" className="button button-dark">신간 도서 보기</Link><Link href="/submission" className="text-link">원고 투고하기 <span>→</span></Link></div><div className="heritage"><span>⌁</span><div><small>SINCE 1995</small><strong>30+ YEARS</strong></div><span>⌁</span></div></div>
+        <div className="hero-books" aria-label="세 출판 브랜드를 상징하는 추상형 책 표지">
+          <div className="hero-book hero-book-navy"><small>생각을 움직이는 책</small><strong>전문성과<br />통찰</strong><i>ECONOMIC BOOKS</i></div>
+          <div className="hero-book hero-book-paper"><small>오늘의 삶에 가까운</small><strong>실용성과<br />활력</strong><i>AMAZON BOOKS</i></div>
+          <div className="hero-book hero-book-green"><small>마음 곁에 머무는</small><strong>문학성과<br />휴식</strong><i>JIPSAJAE</i></div>
+        </div>
       </div>
     </section>
 

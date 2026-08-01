@@ -9,9 +9,9 @@ export function BookCard({ book }: { book: Book }) {
     <article className="book-card">
       <Link href={`/books/${book.slug}`} className="book-card-main">
         <BookCover book={book} />
-        <div className="book-card-copy"><span>{brandNames[book.brand]} · {book.category}</span><h3>{book.title}</h3><p>{book.authorName} · {book.publishedAt.includes("-") ? book.publishedAt.replaceAll("-", ".") : book.publishedAt}</p><p className="book-card-description">{book.description}</p><strong className="book-card-detail">자세히 보기 <span aria-hidden="true">→</span></strong>{book.sample && <em className="sample-badge">SAMPLE · 자료 교체 필요</em>}</div>
+        <div className="book-card-copy"><span>{brandNames[book.brand]} · {book.category}</span><h3>{book.title}</h3><p>{book.authorName}</p><p>{book.publisher} · {book.publishedAt.replaceAll("-", ".")}</p><p className="book-card-description">{book.description}</p><strong className="book-card-detail">도서 상세 보기 <span aria-hidden="true">→</span></strong></div>
       </Link>
-      {purchaseStore && <a className="book-card-purchase" href={purchaseStore.url} target="_blank" rel="noopener noreferrer">{purchaseStore.label} 구매 <span aria-hidden="true">↗</span></a>}
+      {purchaseStore && <a className="book-card-purchase" href={purchaseStore.url} target="_blank" rel="noopener noreferrer">{purchaseStore.label}에서 보기 <span aria-hidden="true">↗</span></a>}
     </article>
   );
 }

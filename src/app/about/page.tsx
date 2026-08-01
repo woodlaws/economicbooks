@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { brands } from "@/data/brands";
 import { siteInfo } from "@/data/site";
@@ -14,6 +15,22 @@ export default function AboutPage() {
     <PageHero eyebrow="SINCE 1995" title="좋은 책은, 오래 남습니다" description="이코노믹북스는 사람의 생각과 세상의 시간을 책으로 잇고, 이코노믹북스·아마존북스·집사재 세 임프린트를 하나의 출판 철학 아래 운영합니다." />
 
     <section className="about-heritage shell"><div className="heritage-number"><small>SINCE</small><strong>1995</strong><span>30+ YEARS OF PUBLISHING</span></div><div><span className="eyebrow">OUR HERITAGE</span><h2>한 권을 오래 만드는 태도</h2><p>1995년부터 이어온 시간은 책을 빨리 만드는 방법보다 어떤 이야기가 독자의 삶에 오래 남는지를 묻는 시간이었습니다.</p><p>확인된 사실을 정직하게 전하고, 저자의 생각이 가장 정확한 형태로 독자에게 닿도록 기획과 편집의 과정을 쌓아갑니다.</p></div></section>
+
+    <section className="publisher-profile shell" aria-labelledby="publisher-heading">
+      <div className="publisher-profile-copy">
+        <span className="eyebrow">PUBLISHER</span>
+        <h2 id="publisher-heading">유창언 대표</h2>
+        <blockquote>“좋은 책은 오래 남습니다.”</blockquote>
+        <p>독자에게 오래 남는 책을 만들기 위해 출판의 본질을 지켜갑니다. 이코노믹북스는 사람과 세상을 연결하는 콘텐츠를 고민합니다.</p>
+        <strong>이코노믹북스 대표 유창언</strong>
+      </div>
+      <figure className="publisher-portrait">
+        <div>
+          <Image src="/images/about/yuchangeon-ceo.png" alt="이코노믹북스 유창언 대표" width={1084} height={1451} sizes="(max-width: 820px) 88vw, 520px" loading="eager" />
+        </div>
+        <figcaption>책과 사람을 잇는 출판의 시간을 이어갑니다.</figcaption>
+      </figure>
+    </section>
 
     <section className="about-manifesto"><div className="shell"><span>OUR PHILOSOPHY</span><blockquote>“한 사람의 오래된 질문이<br />또 다른 사람의 내일에 닿도록.”</blockquote><div><h2>출판 철학</h2><p>좋은 콘텐츠를 발견하고, 정성껏 다듬고, 필요한 독자에게 정확히 연결합니다. 분야는 달라도 세 임프린트가 공유하는 기준입니다.</p></div></div></section>
 

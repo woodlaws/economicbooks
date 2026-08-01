@@ -168,7 +168,7 @@ function EconomicBooksBrandPage({ brandBooks, otherBrands }: { brandBooks: typeo
       </div>
     </section>
 
-    {brandBooks.length > 0 && <section className="section shell"><div className="section-heading"><span className="eyebrow">REPRESENTATIVE BOOKS</span><div><h2>이코노믹북스의 책</h2><Link href="/books?brand=economic-books">도서 전체 보기 <span aria-hidden="true">→</span></Link></div></div><div className="book-grid">{brandBooks.slice(0, 8).map((book) => <BookCard book={book} key={book.slug} />)}</div></section>}
+    {brandBooks.length > 0 && <section className="section shell"><div className="section-heading"><span className="eyebrow">REPRESENTATIVE BOOKS</span><div><h2>이코노믹북스의 책</h2><Link href="/books#economicbooks">도서 전체 보기 <span aria-hidden="true">→</span></Link></div></div><div className="book-grid">{brandBooks.slice(0, 8).map((book) => <BookCard book={book} key={book.slug} />)}</div></section>}
 
     {brandAuthors.length > 0 && <section className="section shell economic-authors"><div className="economic-section-heading"><span className="eyebrow">AUTHORS</span><h2>이코노믹북스의 저자</h2></div><div className="author-grid">{brandAuthors.map((author) => <Link href={`/authors/${author.slug}`} className="author-card" key={author.slug}><AuthorPortrait author={author} /><small>{author.role}</small><h3>{author.name}</h3><p>{author.bio}</p></Link>)}</div></section>}
 
@@ -204,7 +204,7 @@ function EconomicBooksBrandPage({ brandBooks, otherBrands }: { brandBooks: typeo
     </section>
 
     <section className="economic-final-cta">
-      <div className="shell"><span className="eyebrow">WRITE WITH ECONOMIC BOOKS</span><h2>당신의 전문성과 경험을<br />오래 남는 지식의 책으로</h2><p>이코노믹북스는 경제·경영·비즈니스·마케팅 분야에서 독자의 판단을 돕는 원고를 검토합니다.</p><div><Link href={submissionPath} className="button button-paper">이코노믹북스에 원고 투고하기</Link><Link href="/books?brand=economic-books" className="text-link light">이코노믹북스 도서 보기 <span aria-hidden="true">→</span></Link><Link href={consultationPath} className="text-link light">출판 상담 안내 <span aria-hidden="true">→</span></Link></div><small>정식 온라인 접수 채널 연결 전에는 입력 내용과 파일이 전송되지 않습니다.</small></div>
+      <div className="shell"><span className="eyebrow">WRITE WITH ECONOMIC BOOKS</span><h2>당신의 전문성과 경험을<br />오래 남는 지식의 책으로</h2><p>이코노믹북스는 경제·경영·비즈니스·마케팅 분야에서 독자의 판단을 돕는 원고를 검토합니다.</p><div><Link href={submissionPath} className="button button-paper">이코노믹북스에 원고 투고하기</Link><Link href="/books#economicbooks" className="text-link light">이코노믹북스 도서 보기 <span aria-hidden="true">→</span></Link><Link href={consultationPath} className="text-link light">출판 상담 안내 <span aria-hidden="true">→</span></Link></div><small>정식 온라인 접수 채널 연결 전에는 입력 내용과 파일이 전송되지 않습니다.</small></div>
     </section>
   </div>;
 }
@@ -281,7 +281,7 @@ function AmazonBooksBrandPage({ brandBooks, otherBrands }: { brandBooks: typeof 
       </div>
     </section>
 
-    {brandBooks.length > 0 && <section className="section shell"><div className="section-heading"><span className="eyebrow">REPRESENTATIVE BOOKS</span><div><h2>아마존북스의 책</h2><Link href="/books?brand=amazon-books">도서 전체 보기 <span aria-hidden="true">→</span></Link></div></div><div className="book-grid">{brandBooks.slice(0, 8).map((book) => <BookCard book={book} key={book.slug} />)}</div></section>}
+    {brandBooks.length > 0 && <section className="section shell"><div className="section-heading"><span className="eyebrow">REPRESENTATIVE BOOKS</span><div><h2>아마존북스의 책</h2><Link href="/books#amazonbooks">도서 전체 보기 <span aria-hidden="true">→</span></Link></div></div><div className="book-grid">{brandBooks.slice(0, 8).map((book) => <BookCard book={book} key={book.slug} />)}</div></section>}
 
     {brandAuthors.length > 0 && <section className="section shell amazon-authors"><div className="amazon-section-heading"><span className="eyebrow">AUTHORS</span><h2>아마존북스의 저자</h2></div><div className="author-grid">{brandAuthors.map((author) => <Link href={`/authors/${author.slug}`} className="author-card" key={author.slug}><AuthorPortrait author={author} /><small>{author.role}</small><h3>{author.name}</h3><p>{author.bio}</p></Link>)}</div></section>}
 
@@ -317,7 +317,7 @@ function AmazonBooksBrandPage({ brandBooks, otherBrands }: { brandBooks: typeof 
     </section>
 
     <section className="amazon-final-cta">
-      <div className="shell"><span className="eyebrow">WRITE WITH AMAZON BOOKS</span><h2>당신의 경험과 아이디어를<br />오늘의 삶에 가까운 책으로</h2><p>아마존북스는 에세이·어학·실용 분야에서 쉽게 읽히고 생활에 적용할 수 있는 원고를 검토합니다.</p><div><Link href={submissionPath} className="button button-paper">아마존북스에 원고 투고하기</Link><Link href="/books?brand=amazon-books" className="text-link light">아마존북스 도서 보기 <span aria-hidden="true">→</span></Link><Link href={consultationPath} className="text-link light">출판 상담 안내 <span aria-hidden="true">→</span></Link></div><small>정식 온라인 접수 채널 연결 전에는 입력 내용과 파일이 전송되지 않습니다.</small></div>
+      <div className="shell"><span className="eyebrow">WRITE WITH AMAZON BOOKS</span><h2>당신의 경험과 아이디어를<br />오늘의 삶에 가까운 책으로</h2><p>아마존북스는 에세이·어학·실용 분야에서 쉽게 읽히고 생활에 적용할 수 있는 원고를 검토합니다.</p><div><Link href={submissionPath} className="button button-paper">아마존북스에 원고 투고하기</Link><Link href="/books#amazonbooks" className="text-link light">아마존북스 도서 보기 <span aria-hidden="true">→</span></Link><Link href={consultationPath} className="text-link light">출판 상담 안내 <span aria-hidden="true">→</span></Link></div><small>정식 온라인 접수 채널 연결 전에는 입력 내용과 파일이 전송되지 않습니다.</small></div>
     </section>
   </div>;
 }
@@ -394,7 +394,7 @@ function JipsajaeBrandPage({ brandBooks, otherBrands }: { brandBooks: typeof pub
       </div>
     </section>
 
-    {brandBooks.length > 0 && <section className="section shell"><div className="section-heading"><span className="eyebrow">REPRESENTATIVE BOOKS</span><div><h2>집사재의 책</h2><Link href="/books?brand=jipsajae">도서 전체 보기 <span aria-hidden="true">→</span></Link></div></div><div className="book-grid">{brandBooks.slice(0, 8).map((book) => <BookCard book={book} key={book.slug} />)}</div></section>}
+    {brandBooks.length > 0 && <section className="section shell"><div className="section-heading"><span className="eyebrow">REPRESENTATIVE BOOKS</span><div><h2>집사재의 책</h2><Link href="/books#jibsajae">도서 전체 보기 <span aria-hidden="true">→</span></Link></div></div><div className="book-grid">{brandBooks.slice(0, 8).map((book) => <BookCard book={book} key={book.slug} />)}</div></section>}
 
     {brandAuthors.length > 0 && <section className="section shell jipsajae-authors"><div className="jipsajae-section-heading"><span className="eyebrow">AUTHORS</span><h2>집사재의 저자</h2></div><div className="author-grid">{brandAuthors.map((author) => <Link href={`/authors/${author.slug}`} className="author-card" key={author.slug}><AuthorPortrait author={author} /><small>{author.role}</small><h3>{author.name}</h3><p>{author.bio}</p></Link>)}</div></section>}
 
@@ -430,7 +430,7 @@ function JipsajaeBrandPage({ brandBooks, otherBrands }: { brandBooks: typeof pub
     </section>
 
     <section className="jipsajae-final-cta">
-      <div className="shell"><span className="eyebrow">WRITE WITH JIPSAJAE</span><h2>당신이 오래 바라본 삶을<br />독자 곁에 머무는 책으로</h2><p>집사재는 소설·에세이·건강 분야에서 인간과 삶을 깊이 바라보는 문학·회복 원고를 검토합니다.</p><div><Link href={submissionPath} className="button button-paper">집사재에 원고 투고하기</Link><Link href="/books?brand=jipsajae" className="text-link light">집사재 도서 보기 <span aria-hidden="true">→</span></Link><Link href={consultationPath} className="text-link light">출판 상담 안내 <span aria-hidden="true">→</span></Link></div><small>정식 온라인 접수 채널 연결 전에는 입력 내용과 파일이 전송되지 않습니다.</small></div>
+      <div className="shell"><span className="eyebrow">WRITE WITH JIPSAJAE</span><h2>당신이 오래 바라본 삶을<br />독자 곁에 머무는 책으로</h2><p>집사재는 소설·에세이·건강 분야에서 인간과 삶을 깊이 바라보는 문학·회복 원고를 검토합니다.</p><div><Link href={submissionPath} className="button button-paper">집사재에 원고 투고하기</Link><Link href="/books#jibsajae" className="text-link light">집사재 도서 보기 <span aria-hidden="true">→</span></Link><Link href={consultationPath} className="text-link light">출판 상담 안내 <span aria-hidden="true">→</span></Link></div><small>정식 온라인 접수 채널 연결 전에는 입력 내용과 파일이 전송되지 않습니다.</small></div>
     </section>
   </div>;
 }

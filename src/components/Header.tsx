@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 
 const nav = [
   { href: "/books", label: "출간 도서" },
@@ -14,27 +14,17 @@ const nav = [
 
 export function Header() {
   const [open, setOpen] = useState(false);
-  const [searchOpen, setSearchOpen] = useState(false);
-  const [query, setQuery] = useState("");
   const pathname = usePathname();
-  const router = useRouter();
 
   useEffect(() => setOpen(false), [pathname]);
   useEffect(() => {
-    if (!open && !searchOpen) return;
+    if (!open) return;
     const closeOnEscape = (event: KeyboardEvent) => {
-      if (event.key === "Escape") { setOpen(false); setSearchOpen(false); }
+      if (event.key === "Escape") setOpen(false);
     };
     window.addEventListener("keydown", closeOnEscape);
     return () => window.removeEventListener("keydown", closeOnEscape);
-  }, [open, searchOpen]);
-
-  function submitSearch(event: React.FormEvent) {
-    event.preventDefault();
-    if (!query.trim()) return;
-    router.push(`/books?q=${encodeURIComponent(query.trim())}`);
-    setSearchOpen(false);
-  }
+  }, [open]);
 
   return (
     <header className="site-header">
@@ -58,19 +48,11 @@ export function Header() {
           ))}
         </nav>
         <div className="header-actions">
-          <button className="icon-button search-glyph" onClick={() => setSearchOpen((value) => !value)} aria-label={searchOpen ? "도서 검색 닫기" : "도서 검색 열기"} aria-expanded={searchOpen} />
           <Link href="/submission?type=publishing-consultation#consultation-paths" className="header-consult-link">출판 상담</Link>
           <Link href="/submission" className="button button-outline header-cta">원고 투고</Link>
           <button className="menu-button" onClick={() => setOpen((value) => !value)} aria-label={open ? "모바일 메뉴 닫기" : "모바일 메뉴 열기"} aria-expanded={open} aria-controls="mobile-navigation"><span /><span /><span /></button>
         </div>
       </div>
-      {searchOpen && (
-        <form className="header-search" onSubmit={submitSearch}>
-          <label htmlFor="header-query">도서 검색</label>
-          <input id="header-query" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="제목 또는 저자명" autoFocus />
-          <button className="button button-dark" type="submit">검색</button>
-        </form>
-      )}
       {open && (
         <nav className="mobile-nav" id="mobile-navigation" aria-label="모바일 메뉴">
           {nav.map((item) => <Link key={item.href} href={item.href}>{item.label}</Link>)}
