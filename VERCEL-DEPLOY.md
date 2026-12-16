@@ -37,7 +37,7 @@ Vercel의 **Project Settings → Environment Variables**에서 아래 값을 등
 ### 필수
 
 ```text
-NEXT_PUBLIC_SITE_URL=https://economicbooks.vercel.app
+NEXT_PUBLIC_SITE_URL=https://economicbooks.co.kr
 ```
 
 커스텀 도메인을 연결하면 해당 값도 실제 대표 도메인으로 변경합니다.
