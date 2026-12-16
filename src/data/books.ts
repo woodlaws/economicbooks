@@ -30,6 +30,7 @@ export type Book = {
   description: string;
   keywords?: string[];
   targetReaders?: string[];
+  endorsements?: { quote: string; name: string; title: string }[];
   publisherReview: string;
   tableOfContents: string[];
   authorIntroduction: string;
@@ -89,11 +90,23 @@ export const books: Book[] = [
   // ── 이코노믹북스 · 최근 출간 ──
   catalogBook({
     slug: "want-to-dress-well", title: "나도 옷 잘 입는다는 소리를 듣고 싶다", subtitle: "이소은과 함께하는 나만의 패션 기준을 만드는 10일", brand: "economic-books", category: "패션·이미지", authorName: "이소은", authorSlug: "lee-so-eun", publishedAt: "2026-12-21", coverImage: "/images/books/want-to-dress-well.jpg",
-    description: "20년 경력의 퍼스널 이미지 전문가 이소은이 컬러와 체형, 어울리는 이미지를 기준으로 열흘 동안 나만의 패션 기준을 만드는 방법을 안내하는 책입니다.",
+    // 2026-12-16 유창언 대표 제공 표지 대지(나도 옷 대지.pdf)의 앞표지·뒤표지·날개 문구 기준
+    description: "매일 아침 옷장 앞에서 “오늘 뭐 입지?”를 고민하는 사람들에게, 20년 경력의 퍼스널 이미지 전문가 이소은이 나에게 어울리는 옷을 스스로 고르는 기준을 전합니다. 컬러와 체형 등 어울리는 이미지를 중심으로 한 나인이미지(Nine Image) 노하우를 10일 동안 쉽게 따라 할 수 있도록 담았습니다.",
     publisherReview: "“오늘 뭐 입지?” 고민하던 아침이 조금 가벼워지도록, 옷 고르는 기준을 함께 만들어 가는 책",
-    authorIntroduction: "20년 경력의 퍼스널 이미지 전문가. 『퍼스널컬러 이미지 마케팅』의 저자입니다.",
+    targetReaders: [
+      "매일 아침 옷장 앞에서 “오늘 뭐 입지?”를 고민하는 분",
+      "편안함과 격식 사이에서 늘 애매한 옷차림이 고민인 직장인·강사",
+      "비싼 옷보다 나에게 어울리는 옷을 고르는 기준을 갖고 싶은 분",
+      "컬러와 스타일로 호감 가는 첫인상을 만들고 싶은 분",
+    ],
+    endorsements: [
+      { quote: "옷장 문을 열 때마다 항상 고민에 빠진다. 편안함을 추구하는 나의 취향을 따라야 할까, 강의가 일상인 직무에 어울리는 격식을 갖춘 옷을 차려입을까? 이러한 딜레마가 있는 사람들에게 이 책은 아하! 그렇구나!를 느끼며, 나를 가장 적절하게 표현하도록 전문적인 도움을 준다.", name: "소영진", title: "을지대학교 대학원 미용화장품과학과 교수" },
+      { quote: "아무리 AI 만능시대라고 하지만, 옷만은 개인의 취향이고 선택의 영역이다. 본 저서는 어울리는 이미지를 중심으로 컬러와 체형 등 옷을 선택하는 기준을 폭넓게 제시하고, 옷을 잘 입고 싶은 보통 사람들의 욕망과 그 해결책을 설계했다는 점에서 한 번쯤 읽어볼 만한 책이다.", name: "맹명관", title: "마케팅 스페셜리스트, 『브랜드는 변해도 마케터는 남는다』 저자" },
+      { quote: "이 책에서 소개하는 나인이미지의 이론적 바탕에는 테이스트 스케일법이 자리하고 있다. 사람과 이미지가 조화를 이루는 것은 자신만의 아름다움과 개성을 발견하는 중요한 길잡이가 된다. 이 책을 통해 자신의 개성을 발견하고, 그것을 구체적으로 표현하는 방법을 찾을 수 있을 것이다.", name: "가와나미 타카코", title: "테이스트 스케일법 총괄" },
+    ],
+    authorIntroduction: "매일 아침 옷장 앞에서 “오늘 뭐 입지?”를 고민하는 사람들에게, 나에게 어울리는 옷을 스스로 고르는 기준을 전하는 20년 경력의 퍼스널 이미지 전문가. 헤어, 메이크업, 패션 스타일링으로 일을 시작해 뮤지컬 <지킬 앤 하이드> 내한공연 분장 총감독, 연예인 스타일리스트로 활동했다. 이후 기업의 CEO와 리더, 직장인 등 수많은 사람들을 컨설팅하며, 옷을 잘 입는 비결은 타고난 감각이나 비싼 옷이 아니라 자신에게 어울리는 것을 구분하는 기준에 있음을 알게 되었다. 대학원에서 색채와 이미지 관련 연구들을 수행했고, 현장 경험을 더해 나인이미지(Nine Image) 시스템과 이를 적용한 톤앤나인(Tone&Nine) 이미지 컨설팅을 개발했다. 이미지민(IMAGEMEAN) 대표, AICI(국제 이미지 컨설턴트 협회) 서울지부 부회장. 삼성, SK, LG, POSCO, CJ, DB 등 기업 CEO·리더·임직원 컨설팅과 강연을 해 왔으며, 퍼스널 이미지 관련 지식재산권 16건을 보유하고 있다. KBS <우리말 겨루기>, 아리랑TV, MTN 등에 전문가로 출연했다. 지은 책으로 『퍼스널컬러 이미지 마케팅』이 있다.",
     price: 20000, isbn: "978-89-5775-356-9",
-    keywords: ["옷 잘 입는 법", "퍼스널컬러", "이미지 메이킹"], purchaseLinks: {}, sectionType: "latest", featured: true,
+    keywords: ["옷 잘 입는 법", "퍼스널 이미지", "나인이미지", "컬러", "체형", "패션 스타일링"], purchaseLinks: {}, sectionType: "latest", featured: true,
   }),
   catalogBook({
     slug: "retirement-planning-at-50", title: "50에 시작하는 은퇴설계", subtitle: "부의 지도를 그리는 연금, 주식투자, 자산관리, 일자리, 행복지도", brand: "economic-books", category: "재테크", authorName: "손갑헌", authorSlug: "son-gap-heon", publishedAt: "2026-12-25", coverImage: "/images/books/retirement-planning-at-50.jpg",

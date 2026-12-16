@@ -109,8 +109,10 @@ export default async function BookDetailPage({ params }: Props) {
 
       <article className="book-detail shell">
         <div className="detail-cover">
-          <BookCover book={book} large />
-          <span>{book.title} 표지</span>
+          <div className="detail-cover-inner">
+            <BookCover book={book} large />
+            <span>{book.title} 표지</span>
+          </div>
         </div>
 
         <div className="detail-intro">
@@ -166,6 +168,12 @@ export default async function BookDetailPage({ params }: Props) {
             <span className="eyebrow">PUBLISHER&apos;S REVIEW</span>
             <h2>출판사 서평</h2>
             <blockquote>{book.publisherReview}</blockquote>
+          </section> : null}
+
+          {book.endorsements && book.endorsements.length > 0 ? <section className="book-endorsements">
+            <span className="eyebrow">ENDORSEMENTS</span>
+            <h2>추천사</h2>
+            {book.endorsements.map((item) => <figure key={item.name}><blockquote>{item.quote}</blockquote><figcaption><strong>{item.name}</strong> {item.title}</figcaption></figure>)}
           </section> : null}
 
           {book.tableOfContents.length > 0 ? <section className="contents-section">
