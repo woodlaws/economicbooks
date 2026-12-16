@@ -9,7 +9,7 @@ const anchorIds: Record<BrandSlug, string> = {
   jipsajae: "jibsajae",
 };
 
-const sectionLabels: Record<BookSectionType, { eyebrow: string; title: string }> = {
+const sectionLabels: Record<Exclude<BookSectionType, "archive">, { eyebrow: string; title: string }> = {
   latest: { eyebrow: "LATEST RELEASES", title: "최근 출간 도서" },
   popular: { eyebrow: "SELECTED BOOKS", title: "대표 도서" },
 };
@@ -33,7 +33,7 @@ export function BooksCatalog() {
                 <Link href={`/brands/${brand.slug}`}>브랜드 소개 <span aria-hidden="true">→</span></Link>
               </header>
 
-              {(["latest", "popular"] as BookSectionType[]).map((sectionType) => {
+              {(["latest", "popular"] as const).map((sectionType) => {
                 const sectionBooks = brandBooks.filter((book) => book.sectionType === sectionType).slice(0, 4);
                 return (
                   <div className="catalog-shelf" key={sectionType}>

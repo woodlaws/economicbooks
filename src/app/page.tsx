@@ -15,7 +15,7 @@ export default async function Home() {
   const { posts: newsPosts } = await getNewsPosts();
   const featured = publicBooks.find((book) => book.featured);
   const featuredPurchase = featured?.purchaseLinks.yes24;
-  const newBooks = publicBooks.filter((book) => book.newRelease).slice(0, 5);
+  const newBooks = publicBooks.filter((book) => book.newRelease).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 5);
   return <>
     <section className="home-hero">
       <div className="home-hero-inner">

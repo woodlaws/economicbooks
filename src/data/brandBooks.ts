@@ -20,14 +20,14 @@ const brandKeys: Record<BrandSlug, BrandBook["brand"]> = {
 };
 
 const coverPaths: Record<string, string> = {
-  "b2b-sales-standard": "/images/brand-books/economicbooks-01.jpg",
-  "hidden-experts": "/images/brand-books/economicbooks-02.jpg",
-  "being-a-boss-is-hard": "/images/brand-books/economicbooks-03.jpg",
-  "smartstore-marketing": "/images/brand-books/economicbooks-04.jpg",
-  "glorious-solitude": "/images/brand-books/amazonbooks-01.jpg",
-  "hilgi-dictionary": "/images/brand-books/amazonbooks-02.jpg",
-  "designing-seoul-pride": "/images/brand-books/amazonbooks-03.jpg",
-  "easy-finger-food": "/images/brand-books/amazonbooks-04.jpg",
+  "retirement-planning-at-50": "/images/brand-books/economicbooks-01.jpg",
+  "lee-boo-jin-charm-management": "/images/brand-books/economicbooks-02.jpg",
+  "busy-hair-designer-ai-marketing": "/images/brand-books/economicbooks-03.jpg",
+  "chatgpt-marketing": "/images/brand-books/economicbooks-04.jpg",
+  "myo-tsumego": "/images/brand-books/amazonbooks-01.jpg",
+  "politics-of-god": "/images/brand-books/amazonbooks-02.jpg",
+  "korean-medicinal-wild-greens-50": "/images/brand-books/amazonbooks-03.jpg",
+  "easy-home-meals": "/images/brand-books/amazonbooks-04.jpg",
   "korean-feng-shui": "/images/brand-books/jibsajae-01.jpg",
   "ahn-jung-geun-in-my-heart": "/images/brand-books/jibsajae-02.jpg",
   "talking-to-grass-flowers-trees": "/images/brand-books/jibsajae-03.jpg",
@@ -37,7 +37,7 @@ const coverPaths: Record<string, string> = {
 const selectedSlugs = Object.keys(coverPaths);
 
 /**
- * 2026-08-02 YES24 개별 종이책 상품 페이지에서 도서명, 저자,
+ * 2026-12-16 YES24 개별 종이책 상품 페이지에서 도서명, 저자,
  * 출판사, 발행일, 상세 URL을 확인한 큐레이션입니다.
  * 판매 순위가 아니라 공개 리뷰·판매지수, 최근성, 브랜드 대표성을 함께 고려했습니다.
  */
