@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AuthorPortrait } from "@/components/AuthorPortrait";
@@ -185,11 +186,11 @@ export default async function BookDetailPage({ params }: Props) {
           {author || book.authorIntroduction || authorBooks.length > 0 ? <section className="book-author-section">
             <span className="eyebrow">AUTHOR</span>
             <h2>저자 소개</h2>
-            <div className="book-author-profile">
-              {author && <AuthorPortrait author={author} className="book-author-portrait" />}
-              <div>
+            <div className={`book-author-profile${author || book.authorImage ? "" : " no-portrait"}`}>
+              {author ? <AuthorPortrait author={author} className="book-author-portrait" /> : book.authorImage ? <div className="author-portrait book-author-portrait"><Image src={book.authorImage} alt={`${book.authorName} 저자 사진`} fill sizes="(max-width: 560px) 180px, 240px" /></div> : null}
+              <div className="book-author-copy">
                 <h3>{book.authorName}</h3>
-                {(author?.bio || book.authorIntroduction) ? <p>{author?.bio || book.authorIntroduction}</p> : null}
+                {(author?.bio || book.authorIntroduction) ? (author?.bio || book.authorIntroduction).split(/\n{2,}/).map((paragraph, index) => <p key={index}>{paragraph}</p>) : null}
                 {author && <Link className="text-link" href={`/authors/${book.authorSlug}`}>저자 상세페이지 <span>→</span></Link>}
               </div>
             </div>
