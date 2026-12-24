@@ -95,7 +95,7 @@ const leeSoEunBio = "매일 아침 옷장 앞에서 “오늘 뭐 입지?”를 
 export const books: Book[] = [
   // ── 이코노믹북스 · 최근 출간 ──
   catalogBook({
-    slug: "want-to-dress-well", title: "나도 옷 잘 입는다는 소리를 듣고 싶다", subtitle: "이소은과 함께하는 나만의 패션 기준을 만드는 10일", brand: "economic-books", category: "패션·이미지", authorName: "이소은", authorSlug: "lee-so-eun", publishedAt: "2026-12-21", coverImage: "/images/books/want-to-dress-well.jpg",
+    slug: "want-to-dress-well", title: "나도 옷 잘 입는다는 소리를 듣고 싶다", subtitle: "이소은과 함께하는 나만의 패션 기준을 만드는 10일", brand: "economic-books", category: "패션·이미지", authorName: "이소은", authorSlug: "lee-so-eun", publishedAt: "2026-12-28", coverImage: "/images/books/want-to-dress-well.jpg",
     // 2026-12-16 유창언 대표 제공 표지 대지(나도 옷 대지.pdf)의 앞표지·뒤표지·날개 문구 기준
     description: "매일 아침 옷장 앞에서 “오늘 뭐 입지?”를 고민하는 사람들에게, 20년 경력의 퍼스널 이미지 전문가 이소은이 나에게 어울리는 옷을 스스로 고르는 기준을 전합니다. 컬러와 체형 등 어울리는 이미지를 중심으로 한 나인이미지(Nine Image) 노하우를 10일 동안 쉽게 따라 할 수 있도록 담았습니다.",
     publisherReview: "“오늘 뭐 입지?” 고민하던 아침이 조금 가벼워지도록, 옷 고르는 기준을 함께 만들어 가는 책",
@@ -113,7 +113,7 @@ export const books: Book[] = [
     authorImage: leeSoEunImage,
     authorIntroduction: `${leeSoEunBio}\n\n지은 책으로 『퍼스널컬러 이미지 마케팅』이 있다.`,
     price: 20000, isbn: "978-89-5775-356-9",
-    keywords: ["옷 잘 입는 법", "퍼스널 이미지", "나인이미지", "컬러", "체형", "패션 스타일링"], purchaseLinks: {}, sectionType: "latest", featured: true,
+    keywords: ["옷 잘 입는 법", "퍼스널 이미지", "나인이미지", "컬러", "체형", "패션 스타일링"], purchaseLinks: { yes24: "https://www.yes24.com/product/goods/207204522" }, sectionType: "latest", featured: true,
   }),
   catalogBook({
     slug: "retirement-planning-at-50", title: "50에 시작하는 은퇴설계", subtitle: "부의 지도를 그리는 연금, 주식투자, 자산관리, 일자리, 행복지도", brand: "economic-books", category: "재테크", authorName: "손갑헌", authorSlug: "son-gap-heon", publishedAt: "2026-12-25", coverImage: "/images/books/retirement-planning-at-50.jpg",
